@@ -1,0 +1,18 @@
+{
+  "setoresIds": [
+    "comercial"
+  ],
+  "descricao": "No dia 20/11/2026, Dia da Consciência Negra, recebemos a ilustre visita do Mestre Chocolate no nosso podcast.\n\nNesta conversa, refletimos sobre a importância da data e sobre o que ela representa na luta por respeito, igualdade e valorização da cultura negra. Mestre Chocolate também compartilha suas vivências e os desafios que enfrentou ao longo da sua trajetória, num bate-papo inspirador e cheio de aprendizado.",
+  "data": "20/11/2026",
+  "imagem": "/assets/images/projetos/153324.jpg",
+  "status": "Realizado",
+  "categoria": "Educação e Social",
+  "titulo": "Consciência Negra",
+  "links": [
+    {
+      "url": "https://youtu.be/eqVcN1MSq2U",
+      "texto": "Entrevista com o Mestre Chocolate - Viva+ Cast"
+    }
+  ],
+  "geral": false
+}
